@@ -2,22 +2,67 @@
 # The item type.
 # Valid input:
 # Caliburn item types
-type: CUSTOM_DEFAULT
+type: "CUSTOM_DEFAULT"
 
 # The item material.
 # Valid input:
-# Bukkit Material enum name, https://hub.spigotmc.org/javadocs/bukkit/
-material: IRON_SWORD
+# Bukkit Material enum name, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+material: "IRON_SWORD"
+
+# The item durability
+# Valid input:
+# Any short
+durability: 35
+
+# A custom display name.
+# Valid input:
+# Any string; color codes supported.
+name: "&4CustomName"
+
+# Hide flags to hide meta data from the hover description.
+# Valid input:
+# Bukkit ItemFlag enum name, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html
+itemFlags:
+  - "HIDE_ATTRIBUTES"
+  - "HIDE_ENCHANTS"
+
+# The item enchantments
+# Valid input:
+# Bukkit Enchantment enum name as keys, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
+# Any integer as a value
+enchantments:
+  "PROTECTION_ENVIRONMENTAL": 4
+  "THORNS": 1
+
+# The item attribute modifiers
+# Valid input:
+# Any string as the name
+# Bukkit Attribute enum name as the type, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/attribute/Attribute.html
+# Bukkit Operation enum name as the operation, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/attribute/AttributeModifier.Operation.html
+# Slot enum names as the slots
+# Any double as the amount
+
+attributes:
+  name:
+    type: "GENERIC_ATTACK_DAMAGE"
+    slots:
+      - "MAIN_HAND"
+      - "HEAD"
+    operation: "ADD_NUMBER"
+    amount: 8.5
 
 # The damage modifiers for a collection of mobs.
 # Valid input:
-# Listed CategoryDamageModifier identifiers
+# Listed CategoryDamageModifier identifiers as keys
+# Any double as a value
 categoryDamageModifiers:
-    category: 2.0
+  category: 2.0
 
 # The damage modifiers for a specific mob species.
 # Valid input:
-# Caliburn mob IDs
+# Caliburn mob IDs as keys
+# Any double as a value
 mobDamageModifiers:
-    50: 0.5
+  50: 0.5
+
 ```
