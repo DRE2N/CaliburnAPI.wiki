@@ -19,6 +19,13 @@ durability: 35
 # Any string; color codes supported.
 name: "&4CustomName"
 
+# Custom lore lines.
+# Valid input:
+# Any string; color codes supported.
+lores:
+ - "&4This is the first line."
+ - "&6This is the second line."
+
 # Hide flags to hide meta data from the hover description.
 # Valid input:
 # Bukkit ItemFlag enum name, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html
