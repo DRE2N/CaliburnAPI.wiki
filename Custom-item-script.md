@@ -50,11 +50,17 @@ enchantments:
 # Any double as the amount
 
 attributes:
-  name:
+  nameOfFirstAttribute:
     type: "GENERIC_ATTACK_DAMAGE"
     slots:
       - "MAIN_HAND"
       - "HEAD"
+    operation: "ADD_NUMBER"
+    amount: 8.5
+  nameOfSecondAttribute:
+    type: "GENERIC_MOVEMENT_SPEED"
+    slots:
+      - "OFF_HAND"
     operation: "ADD_NUMBER"
     amount: 8.5
 
