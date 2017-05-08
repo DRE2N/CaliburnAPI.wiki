@@ -54,7 +54,11 @@ attributes:
     type: "GENERIC_ATTACK_DAMAGE"
     slots:
       - "MAIN_HAND"
+      - "OFF_HAND"
       - "HEAD"
+      - "TORSO"
+      - "LEGS"
+      - "FEET"
     operation: "ADD_NUMBER"
     amount: 8.5
   nameOfSecondAttribute:
