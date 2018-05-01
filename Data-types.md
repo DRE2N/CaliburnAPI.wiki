@@ -74,6 +74,7 @@ One of the key features of Caliburn is that items and mobs can be identified by 
 
 ### Mob ID
 Just like for item IDs, Caliburn also provides multiple types of mob identifiers.
+
 | Format | Example: Mushroom cow | Example: Magma Cube |
 | ------ |:---------------------:|:-------------------:|
 | Numeric ID | key: 96 | key: 62 |
