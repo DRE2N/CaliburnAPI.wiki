@@ -4,7 +4,7 @@ Item types determine what kind of item an item is. Some things, like damage valu
 ## Settings that do not depend on item types
 | Key | Value | Function |
 |:---:|:-----:|:--------:|
-| categoryDamageModifiers | [Map](data-types#map) of [category](categories) IDs / [double](data-types#double) attack damage modifiers | Allows you to modify the damage dealt to a category of mobs with this item. |
+| categoryDamageModifiers | [Map](data-types#map) of [category](categories) IDs / [double](data-types#primitive-values) attack damage modifiers | Allows you to modify the damage dealt to a category of mobs with this item. |
 | mobDamageModifiers  | Map of mob IDs / double attack damage modifiers  | Allows you to modify the damage dealt to a mob type with this item. |
 
 ## Custom item types
@@ -15,7 +15,7 @@ Item types determine what kind of item an item is. Some things, like damage valu
 | material | [Item ID](data-types#item-id) | Sets the item to use as a base |
 | name | [String](data-types#firework-effects) | Sets the display name. Color codes (e.g. &6) are supported |
 | lores | [List](data-types#list) of Strings | Adds lore lines to the item. CCs are supported |
-| enchantments | Map of [enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) / [integer](data-types#integer) levels | Adds enchantments |
+| enchantments | Map of [enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) / [integer](data-types#primitive-values) levels | Adds enchantments |
 | itemFlags | List of [item flags](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) | Adds item flags |
 | attributes | Map of attribute names and [attribute data](data-types#attribute-data) | 
 
@@ -32,8 +32,8 @@ Item types determine what kind of item an item is. Some things, like damage valu
 ### EQUIPMENT
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
-| durability | [Short](data-types#short) | Sets a durability value. Not intended to be used to determine a pre 1.13 item type |
-| unbreakable | [Boolean](data-types#boolean) | Makes the item unbreakable if set to true |
+| durability | [Short](data-types#primitive-values) | Sets a durability value. Not intended to be used to determine a pre 1.13 item type |
+| unbreakable | [Boolean](data-types#primitive-values) | Makes the item unbreakable if set to true |
 
 ### FIREWORK
 | Key  | Value | Function |
