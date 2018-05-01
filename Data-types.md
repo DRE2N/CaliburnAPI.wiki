@@ -65,18 +65,18 @@ One of the key features of Caliburn is that items and mobs can be identified by 
 
 | Format | Example: golden sword | Example: lapis lazuli |
 | ------ |:---------------------:|:---------------------:|
-| Numeric ID | 283 | (none) |
-| Numeric ID and data | 283:0 | 351:4 |
-| Minecraft | golden_sword | lapis_lazuli |
-| Bukkit 1.13+ | GOLDEN_SWORD | LAPIS_LAZULI |
-| Bukkit -1.12 | GOLD_SWORD | (none) |
-| Bukkit -1.12 and data | GOLD_SWORD:0 | INK_SACK:4 |
+| Numeric ID | key: 283 | (none) |
+| Numeric ID and data | key: "283:0" | key: "351:4" |
+| Minecraft | key: "golden_sword" | key: "lapis_lazuli" |
+| Bukkit 1.13+ | key: "GOLDEN_SWORD" | key: "LAPIS_LAZULI" |
+| Bukkit -1.12 | key: "GOLD_SWORD" | (none) |
+| Bukkit -1.12 and data | key: "GOLD_SWORD:0" | key: "INK_SACK:4" |
 
 ### Mob ID
 Just like for item IDs, Caliburn also provides multiple types of mob identifiers.
 | Format | Example: Mushroom cow | Example: Magma Cube |
 | ------ |:---------------------:|:-------------------:|
-| Numeric ID | 96 | 62 |
-| Minecraft 1.11+ | mooshroom | magma_cube |
-| Minecraft -1.10 | MushroomCow | LavaSlime |
-| Bukkit | MOOSHROOM | MAGMA_CUBE |
+| Numeric ID | key: 96 | key: 62 |
+| Minecraft 1.11+ | key: "mooshroom" | key: "magma_cube" |
+| Minecraft -1.10 | key: "MushroomCow" | key: "LavaSlime" |
+| Bukkit | key: "MOOSHROOM" | key: "MAGMA_CUBE" |
