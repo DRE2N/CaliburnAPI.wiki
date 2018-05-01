@@ -59,3 +59,24 @@ Many nice texture values meant to be used with heads can be found [here](https:/
 ```
 key: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjM0ODdkNDU3ZjkwNjJkNzg3YTNlNmNlMWM0NjY0YmY3NDAyZWM2N2RkMTExMjU2ZjE5YjM4Y2U0ZjY3MCJ9fX0="
 ```
+
+### Item ID
+One of the key features of Caliburn is that items and mobs can be identified by **fully version independent** identifier strings. Possible identifiers are:
+
+| Format | Example: golden sword | Example: lapis lazuli |
+| ------ |:---------------------:|:---------------------:|
+| Numeric ID | 283 | (none) |
+| Numeric ID and data | 283:0 | 351:4 |
+| Minecraft | golden_sword | lapis_lazuli |
+| Bukkit 1.13+ | GOLDEN_SWORD | LAPIS_LAZULI |
+| Bukkit -1.12 | GOLD_SWORD | (none) |
+| Bukkit -1.12 and data | GOLD_SWORD:0 | INK_SACK:4 |
+
+### Mob ID
+Just like for item IDs, Caliburn also provides multiple types of mob identifiers.
+| Format | Example: Mushroom cow | Example: Magma Cube |
+| ------ |:---------------------:|:-------------------:|
+| Numeric ID | 96 | 62 |
+| Minecraft 1.11+ | mooshroom | magma_cube |
+| Minecraft -1.10 | MushroomCow | LavaSlime |
+| Bukkit | MOOSHROOM | MAGMA_CUBE |
