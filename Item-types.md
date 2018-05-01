@@ -4,7 +4,7 @@ Item types determine what kind of item an item is. Some things, like damage valu
 ## Settings that do not depend on item types
 | Key | Value | Function |
 |:---:|:-----:|:--------:|
-| categoryDamageModifiers | Map of category IDs / double attack damage modifiers | Allows you to modify the damage dealt to a category of mobs with this item. |
+| categoryDamageModifiers | [Map](data-types#map) of [category](categories) IDs / [double](data-types#double) attack damage modifiers | Allows you to modify the damage dealt to a category of mobs with this item. |
 | mobDamageModifiers  | Map of mob IDs / double attack damage modifiers  | Allows you to modify the damage dealt to a mob type with this item. |
 
 ## Custom item types
@@ -12,27 +12,27 @@ Item types determine what kind of item an item is. Some things, like damage valu
 ### DEFAULT
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
-| material | Item ID | Sets the item to use as a base |
-| name | String | Sets the display name. Color codes (e.g. &6) are supported |
-| lores | List of Strings | Adds lore lines to the item. CCs are supported |
-| enchantments | Map of enchantments / integer levels | Adds enchantments |
-| itemFlags | List of item flags | Adds item flags |
-| attributes | Map of attribute names and attribute data | 
+| material | [Item ID](data-types#item-id) | Sets the item to use as a base |
+| name | [String](data-types#firework-effects) | Sets the display name. Color codes (e.g. &6) are supported |
+| lores | [List](data-types#list) of Strings | Adds lore lines to the item. CCs are supported |
+| enchantments | Map of [enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) / [integer](data-types#integer) levels | Adds enchantments |
+| itemFlags | List of [item flags](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) | Adds item flags |
+| attributes | Map of attribute names and [attribute data](data-types#attribute-data) | 
 
 ### BANNER
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
-| patterns | Map of DyeColor / pattern type | Adds a colored banner pattern |
+| patterns | Map of [DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) / [pattern type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) | Adds a colored banner pattern |
 
 ### ENCHANTED_BOOK
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
-| storedEnchantments| Map of enchantments / integer levels | Adds stored enchantments like used by enchanted books |
+| storedEnchantments | Map of enchantments / integer levels | Adds stored enchantments like used by enchanted books |
 
 ### EQUIPMENT
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
-| durability | Short | Sets a durability value. Not intended to be used to determine a pre 1.13 item type |
+| durability | [Short](data-types#short) | Sets a durability value. Not intended to be used to determine a pre 1.13 item type |
 | unbreakable | [Boolean](data-types#boolean) | Makes the item unbreakable if set to true |
 
 ### FIREWORK
