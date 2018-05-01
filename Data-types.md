@@ -4,6 +4,8 @@ Basically means this:
 key: value
 ```
 
+Note that keys are always [Strings](string), while values may be any value listed here.
+
 ### Primitive values
 | Type | Size | Annotation | Example |
 |:----:|:----:|:----------:|:------- |
@@ -14,6 +16,12 @@ key: value
 | Float | 32 Bit | Decimal number | key: .23 |
 | Double | 64 Bit | Decimal number (may be large af) | key: 5430.674343 |
 | Boolean | 1 Bit | True / false value | key: true |
+
+### String
+A String is a sequence of characters. Since some values break the YAML syntax, you might need to add "" to indicate the beginning and the end of the string.
+```
+key: "This is a String"
+```
 
 ### List
 ```
