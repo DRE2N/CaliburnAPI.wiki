@@ -51,3 +51,11 @@ key:
 ```
 key: "c3fd48a2-c23c-4952-84e7-bf62a1408c99"
 ```
+
+### Base64
+https://www.base64encode.org can be used to encode Base64 strings. A common Minecraft related use case is the serialization of user profiles to make persistent texture values.
+
+Many nice texture values meant to be used with heads can be found [here](https://freshcoal.com/maincollection.php).
+```
+key: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjM0ODdkNDU3ZjkwNjJkNzg3YTNlNmNlMWM0NjY0YmY3NDAyZWM2N2RkMTExMjU2ZjE5YjM4Y2U0ZjY3MCJ9fX0="
+```
