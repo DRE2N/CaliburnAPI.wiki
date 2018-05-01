@@ -2,11 +2,11 @@
 # The item type.
 # Valid input:
 # Caliburn item types
-type: "CUSTOM_DEFAULT"
+type: "DEFAULT"
 
 # The item material.
 # Valid input:
-# Bukkit Material enum name, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+# Caliburn ID of a vanilla item
 material: "IRON_SWORD"
 
 # The item durability
