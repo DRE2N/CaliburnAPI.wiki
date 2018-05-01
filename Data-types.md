@@ -36,3 +36,18 @@ key:
   value_key: "Value String"
   another_value_key: 5.678
 ```
+
+### Attribute data
+```
+
+```
+
+### Firework effects
+```
+
+```
+
+### UUID
+```
+key: "c3fd48a2-c23c-4952-84e7-bf62a1408c99"
+```
