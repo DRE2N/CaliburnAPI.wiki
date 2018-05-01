@@ -22,7 +22,7 @@ Item types determine what kind of item an item is. Some things, like damage valu
 ### BANNER
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
-| patterns | Map of [DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) / [pattern type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) | Adds a colored banner pattern |
+| patterns | Map of [dye color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) / [pattern type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) | Adds a colored banner pattern |
 
 ### ENCHANTED_BOOK
 | Key  | Value | Function |
