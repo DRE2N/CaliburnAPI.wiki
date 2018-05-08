@@ -1,10 +1,12 @@
-### Key and value
+## Key and value
 Basically means this:
 ```
 key: value
 ```
 
 Note that keys are always [Strings](string), while values may be any value listed here.
+
+## Common data types
 
 ### Primitive values
 | Type | Size | Annotation | Example |
@@ -37,16 +39,6 @@ key:
   another_value_key: 5.678
 ```
 
-### Attribute data
-```
-
-```
-
-### Firework effects
-```
-
-```
-
 ### UUID
 ```
 key: "c3fd48a2-c23c-4952-84e7-bf62a1408c99"
@@ -60,8 +52,55 @@ Many nice texture values meant to be used with heads can be found [here](https:/
 key: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjM0ODdkNDU3ZjkwNjJkNzg3YTNlNmNlMWM0NjY0YmY3NDAyZWM2N2RkMTExMjU2ZjE5YjM4Y2U0ZjY3MCJ9fX0="
 ```
 
-### Item ID
-One of the key features of Caliburn is that items and mobs can be identified by **fully version independent** identifier strings. Possible identifiers are:
+## Data types related to Minecraft
+
+### Attribute data
+```
+
+```
+
+### Firework effects
+```
+
+```
+
+### Items
+Caliburn provides multiple ways to (de-) serialize item stacks.
+
+### Bukkit
+Caliburn recognizes the internal item stack serialization format of Bukkit:
+
+```
+key:
+  ==: org.bukkit.inventory.ItemStack
+  type: IRON_SWORD
+  damage: 55
+  amount: 1
+```
+
+### Simple item stack serialization
+This format allows to create customizable item stacks with just one line of the config file:
+```
+key: "item:<id>,<amount>,<damage>,<data>"
+```
+Example:
+```
+key: "item:golden_sword,16,50,E:PROTECTION_ENVIRONMENTAL#4,F:HIDE_ATTRIBUTES,L:&6Lore line 1<br>&7Lore line 2,U"
+```
+The "item:" prefix may also be left out.
+
+"Data" may be:
+
+| Tag | Valid input | Example |
+| --- |:---:|:---:|
+| ENCHANTMENT / ENCH / E | [enchantment](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)#level | E:PROTECTION_ENVIRONMENTAL#4 |
+| ITEMFLAG / FLAG / F | [Item flag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) | F:HIDE_ATTRIBUTES |
+| LORE / L | String (color codes are supported; use `<br>` to indicate the start of the next line) | L:&6Lore line 1<br>&7Lore line 2 |
+| NAME / N | String (color codes are supported) | N:&4Custom item name |
+| UNBREAKABLE / U | (nothing) | U |
+
+#### Item ID
+The item ID determines the item type. One of the key features of Caliburn is that items and mobs can be identified by **fully version independent** identifier strings. Possible identifiers are:
 
 | Format | Example: golden sword | Example: lapis lazuli |
 | ------ |:---------------------:|:---------------------:|
@@ -72,7 +111,10 @@ One of the key features of Caliburn is that items and mobs can be identified by 
 | Bukkit -1.12 | key: "GOLD_SWORD" | (none) |
 | Bukkit -1.12 and data | key: "GOLD_SWORD:0" | key: "INK_SACK:4" |
 
-### Mob ID
+### Mobs
+Caliburn provides multiple ways to (de-) serialize mobs.
+
+#### Mob ID
 Just like for item IDs, Caliburn also provides multiple types of mob identifiers.
 
 | Format | Example: Mushroom cow | Example: Magma Cube |
