@@ -56,7 +56,24 @@ key: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubm
 
 ### Attribute data
 ```
-
+key:
+  nameOfFirstAttribute:
+    type: "GENERIC_ATTACK_DAMAGE"
+    slots:
+      - "MAIN_HAND"
+      - "OFF_HAND"
+      - "HEAD"
+      - "TORSO"
+      - "LEGS"
+      - "FEET"
+    operation: "ADD_NUMBER"
+    amount: 8.5
+  nameOfSecondAttribute:
+    type: "GENERIC_MOVEMENT_SPEED"
+    slots:
+      - "OFF_HAND"
+    operation: "ADD_NUMBER"
+    amount: 8.5
 ```
 
 ### Firework effects
