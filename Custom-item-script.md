@@ -9,11 +9,6 @@ type: "DEFAULT"
 # Caliburn ID of a vanilla item
 material: "IRON_SWORD"
 
-# The item durability
-# Valid input:
-# Any short
-durability: 35
-
 # A custom display name.
 # Valid input:
 # Any string; color codes supported.
