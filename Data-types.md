@@ -67,7 +67,7 @@ key:
       - "LEGS"
       - "FEET"
     operation: "ADD_NUMBER"
-    amount: 8.5
+    amount: 8.5 # double
   nameOfSecondAttribute:
     type: "GENERIC_MOVEMENT_SPEED"
     slots:
@@ -78,7 +78,14 @@ key:
 
 ### Firework effects
 ```
-
+key:
+  power: 40 # 0-128
+  effects:
+    type: # See https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/FireworkEffect.Type.html
+    colors: LIST OF NUMERIC BGR VALUES
+    fadeColors: LIST OF NUMERIC BGR VALUES
+    hasFlicker: true
+    hasTrail: true
 ```
 
 ### Items
