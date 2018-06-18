@@ -1,4 +1,5 @@
 ## Dependencies
+If you don't like to shade Caliburn into your final Java archive, you can use ItemsXL as a runtime dependency instead.
 ```
         <dependency>
             <groupId>de.erethon</groupId>
