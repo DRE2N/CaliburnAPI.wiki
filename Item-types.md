@@ -1,5 +1,5 @@
 ## What do item types do?
-Item types determine what kind of item an item is. Some things, like damage values or banner patterns, cannot be applied to all items. Using the respective item type allows you to use settings that are not available for the default type.
+Item types determine what kind of item an item is. Some item traits, like damage values or banner patterns, cannot be applied to all items. Using the respective item type allows you to use settings that are not available for the default type.
 
 ## Settings that do not depend on item types
 | Key | Value | Function |
