@@ -45,4 +45,4 @@ Item types determine what kind of item an item is. Some item traits, like damage
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
 | skullOwner | [UUID](data-types#uuid) or String | Sets a skull owner whose skin will be used |
-| unbreakable | [Base64](data-types#base64) | Sets a texture independently of the skull owner |
+| textureValue | [Base64](data-types#base64) | Sets a texture independently of the skull owner |
