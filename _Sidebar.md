@@ -10,6 +10,6 @@ The API and its contents
 * [Hooking into Caliburn](hooking-into-caliburn)
 * [Categorizables](categorizables)
 * [Categories](categories)
-* [Vanilla items & mobs](vanilla-items-mobs)
-* [Custom items & mobs](custom-items-mobs)
+* [Vanilla items & mobs](vanilla-items-&-mobs)
+* [Custom items](custom-items)
 * [Loot tables](loot-tables)
