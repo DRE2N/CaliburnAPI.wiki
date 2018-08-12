@@ -8,6 +8,7 @@
 The API and its contents
 * [Maven repository](maven-repository)
 * [Hooking into Caliburn](hooking-into-caliburn)
+* [Categorizables](categorizables)
 * [Categories](categories)
 * [Vanilla items & mobs](vanilla-items-mobs)
 * [Custom items & mobs](custom-items-mobs)
