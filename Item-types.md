@@ -9,7 +9,7 @@ Item types determine what kind of item an item is. Some item traits, like damage
 
 ## Custom item types
 
-### DEFAULT
+### DEFAULT (CustomItem)
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
 | material | [Item ID](data-types#item-id) | Sets the item to use as a base |
@@ -19,29 +19,29 @@ Item types determine what kind of item an item is. Some item traits, like damage
 | itemFlags | List of [item flags](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) | Adds item flags |
 | attributes | Map of attribute names and [attribute data](data-types#attribute-data) | 
 
-### BANNER
+### BANNER (CustomBanner)
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
 | patterns | Map of [dye color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) / [pattern type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) | Adds a colored banner pattern |
 
-### ENCHANTED_BOOK
+### ENCHANTED_BOOK (CustomEnchantedBook)
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
 | storedEnchantments | Map of enchantments / integer levels | Adds stored enchantments like used by enchanted books |
 
-### EQUIPMENT
+### EQUIPMENT (CustomEquipment)
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
 | durability | [Short](data-types#primitive-values) | Sets a durability value. Not intended to be used to determine a pre 1.13 item type |
 | unbreakable | [Boolean](data-types#primitive-values) | Makes the item unbreakable if set to true |
 
-### FIREWORK
+### FIREWORK (CustomFirework)
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
 | power | Integer | Sets the firework power |
 | effects | List of [firework effects](data-types#firework-effects) | Adds effects to the firework |
 
-### HEAD
+### HEAD (CustomHead)
 | Key  | Value | Function |
 |:----:|:-----:|:--------:|
 | skullOwner | [UUID](data-types#uuid) or String | Sets a skull owner whose skin will be used |
