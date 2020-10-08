@@ -1,5 +1,8 @@
 [Home](home)
 
+1.0
+* [Identifier types](identifier-types)
+
 (De-) Serialization
 * [Custom item script](custom-item-script)
 * [Data types](data-types)
