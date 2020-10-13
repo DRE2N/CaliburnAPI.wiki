@@ -1,1 +1,1 @@
-Wiki: © 2016-2018 Daniel Saukel and contributors, licensed under [CC BY-SA](http://creativecommons.org/licenses/by-sa/3.0/legalcode)
+Wiki: © 2016-2020 Daniel Saukel and contributors, licensed under [CC BY-SA](http://creativecommons.org/licenses/by-sa/3.0/legalcode)
