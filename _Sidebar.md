@@ -1,13 +1,13 @@
 [Home](home)
 
 * [Getting started](getting-started)
-* [Identifier types](identifier-types)
 * [Maven repository](maven-repository)
 * [Hooking into Caliburn](hooking-into-caliburn)
 * [Categorizables](categorizables)
 * [Categories](categories)
 * [Vanilla items & mobs](vanilla-items-&-mobs)
 * [Custom items](custom-items)
+* [Identifier types](identifier-types)
 * [Loot tables](loot-tables)
 
 Old articles (v0.5.5)
