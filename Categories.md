@@ -1,9 +1,7 @@
 Similiar to the tag system in Vanilla Minecraft, **categories** group items or mobs together sothat they can easilier be referred to. The most important use case is to set damage modifiers to an item or mob, sothat for example a weapon can be more effective against several mobs than against others.
 
-## Scripting categories with ItemsXL
-Categories can be scripted with ItemsXL.
+Categories can be created through scripts.
 
-This is an example for your ItemCategories.yml.
 ```
 A_CATEGORY:
   - 267 # IRON SWORD
