@@ -11,7 +11,8 @@ meta: # Meta uses Bukkit's internal serialization system.
   ==: ItemMeta
   meta-type: UNSPECIFIC
 
-# These OPTIONAL settings should specify a class that provides custom handlers implemented through a custom Java plugin.
+# These OPTIONAL settings should specify a class
+# that provides custom handlers implemented through a custom Java plugin.
 # They do not need to be included in most cases.
 damageHandler: "de.erethon.mycustomitemplugin.MySwordDamageHandler"
 dropHandler: "de.erethon.mycustomitemplugin.MySwordDropHandler"
