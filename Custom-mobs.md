@@ -26,6 +26,23 @@ equipment: NameOfMyEquipmentLootTable
 # Or:
 equipment:
   ==: de.erethon.caliburn.loottable.LootTable
+  'leggings':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2580
+      type: DIAMOND_LEGGINGS
+    chance: 100.0
+  'mainHand':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2580
+      type: ENCHANTED_BOOK
+      meta:
+        ==: ItemMeta
+        meta-type: ENCHANTED
+        stored-enchants:
+          OXYGEN: 3
+    chance: 100.0
 removeWhenFarAway: true
 hasAI: true
 isCollidable: true
@@ -36,6 +53,23 @@ drops: NameOfMyDropsLootTable
 # Or:
 drops:
   ==: de.erethon.caliburn.loottable.LootTable
+  '0':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2580
+      type: DIAMOND_LEGGINGS
+    chance: 100.0
+  '1':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2580
+      type: ENCHANTED_BOOK
+      meta:
+        ==: ItemMeta
+        meta-type: ENCHANTED
+        stored-enchants:
+          OXYGEN: 3
+    chance: 100.0
 
 # These OPTIONAL settings should specify a class
 # that provides custom handlers implemented through a custom Java plugin.
