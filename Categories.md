@@ -24,6 +24,13 @@ ANOTHER_CATEGORY:
   - MY_CUSTOM_MOB
 ```
 
+A damage modifier in an item script may look like this:
+```
+...
+categoryDamageModifiers:
+  ANOTHER_CATEGORY: 2.0
+```
+
 ### API
 ```
 String id = "NAME_OF_THE_CATEGORY";
