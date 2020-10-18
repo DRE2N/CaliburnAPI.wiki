@@ -33,4 +33,4 @@ The name of an entry may be any string. If a numeric value is used, the item wil
 * leggings
 * boots
 
-In the API, all slots have constants named similarly in the LootTable class.
+In the API, all slots have constants named similarly in the LootTable class. LootTable#setEntityEquipment(EntityEquipment) populates an instance of EntityEquipment and LootTable#readEntityEquipment(EntityEquipment) reads LootTable entries from EntityEquipment.
