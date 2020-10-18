@@ -7,6 +7,7 @@
 * [Categories](categories)
 * [Vanilla items & mobs](vanilla-items-&-mobs)
 * [Custom items](custom-items)
+* [Custom mobs](custom-mobs)
 * [Identifier types](identifier-types)
 * [Loot tables](loot-tables)
 
