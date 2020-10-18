@@ -8,3 +8,14 @@
 * The admin needs to do no more than specifying the registered ID of X in B's config file because B uses Caliburn.
 
 [ItemsXL](https://github.com/DRE2N/ItemsXL) is a basic implementation that offers commands to manage content registered in Caliburn ingame.
+
+Caliburn's files are stored in the plugins/Caliburn directory.
+
+* Caliburn
+  * custom: Folder where custom content is loaded from.
+    * [items](custom-items)
+    * [loottables](loot-tables)
+    * [mobs](custom-mobs)
+  * [vanilla](vanilla-items-&-mobs): Folder with automatically generated scripts of Vanilla items and mobs.
+  * [ItemCategories.yml](categories)
+  * [MobCategories.yml](categories)
