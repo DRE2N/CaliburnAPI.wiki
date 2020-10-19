@@ -1,6 +1,5 @@
 [Home](home)
 
-* [Getting started](getting-started)
 * [Maven repository](maven-repository)
 * [Hooking into Caliburn](hooking-into-caliburn)
 * [Categorizables](categorizables)
