@@ -9,8 +9,3 @@
 * [Custom mobs](custom-mobs)
 * [Identifier types](identifier-types)
 * [Loot tables](loot-tables)
-
-Old articles (v0.5.5)
-* [Custom item script](custom-item-script)
-* [Data types](data-types)
-* [Item types](item-types)
