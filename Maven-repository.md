@@ -4,13 +4,13 @@ If you don't like to shade Caliburn into your final Java archive, you can use It
         <dependency>
             <groupId>de.erethon</groupId>
             <artifactId>caliburn</artifactId>
-            <version>0.4.1</version>
+            <version>1.0.2</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
             <groupId>de.erethon</groupId>
             <artifactId>itemsxl</artifactId>
-            <version>0.4.1</version>
+            <version>1.0.2</version>
             <scope>provided</scope>
         </dependency>
 ```
@@ -19,7 +19,7 @@ If you don't like to shade Caliburn into your final Java archive, you can use It
 ```
         <repository>
             <id>dre-repo</id>
-            <url>http://erethon.de/repo/</url>
+            <url>https://erethon.de/repo/</url>
         </repository>
 ```
 
