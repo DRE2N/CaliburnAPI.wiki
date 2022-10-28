@@ -2,9 +2,10 @@ _See also: [Categorizable](categorizable)_
 
 A **custom item** within the sense of Caliburn is a template for an item stack. Thus, custom items do not have an amount.
 
-Caliburn stores custom items under _plugin/Caliburn/custom/items_. The file name (without the .yml extension) is the ID of the item.
 ### It is recommended to use ItemsXL's **/ixl registerItem** command to read the traits from an item stack automatically.
+Alternatively, Items can also be configured using a file.
 
+Caliburn stores custom items under _plugin/Caliburn/custom/items_. The file name (without the .yml extension) is the ID of the item.
 ```
 idType: LORE # See https://github.com/DRE2N/CaliburnAPI/wiki/identifier-types
 material: GOLDEN_SWORD
