@@ -27,7 +27,7 @@ textureValue: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY
 nbt: ... # NBT tags to modify the item
 ```
 
-It is recommended to use ItemsXL's /ixl registerItem command to read the traits from an item stack automatically.
+### It is recommended to use ItemsXL's /ixl registerItem command to read the traits from an item stack automatically.
 
 ## API
 ### Registration
